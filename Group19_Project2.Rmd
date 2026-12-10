@@ -1,0 +1,122 @@
+---
+title: "Themed dashboard"
+output: 
+  flexdashboard::flex_dashboard:
+    theme:
+      bg: "#101010"
+      fg: "#FDF7F7" 
+      primary: "#861F41"
+      base_font:
+        google: Prompt
+      code_font:
+        google: JetBrains Mono
+    orientation: columns
+    vertical_layout: fill
+---
+
+```{r setup, include=FALSE}
+library(flexdashboard)
+# Install thematic and un-comment for themed static plots (i.e., ggplot2)
+# thematic::thematic_rmd()
+```
+
+# Abstract
+
+## Column {data-width=650}
+
+### Abstract
+A short summary of your data, questions, methods, and key findings.
+
+```{r}
+```
+
+# Introduction
+
+## Column {.tabset}
+
+### Introduction
+The source(s), how the data were collected and prepared, the sample size, and why the data matter.
+
+```{r}
+```
+
+### Dictionary
+A brief table describing each variable you use: its name, description, type, and units.
+
+# EDA
+
+## Column {data-width=650}
+
+### Exploratory Data Analysis
+Summary statistics and plots that motivate your research questions
+
+```{r}
+```
+
+# Regression Questions
+
+## Column {.tabset}
+
+### Q1
+one page for EACH of the regression questions
+
+```{r}
+```
+
+### Q2
+one page for EACH of the regression questions
+
+```{r}
+```
+
+### Q3
+one page for EACH of the regression questions
+
+```{r}
+```
+
+# Classification Questions
+
+## Column {.tabset}
+
+### Q1
+ne page for EACH of the classification questions for a total of 6 pages
+
+```{r}
+```
+
+### Q2
+ne page for EACH of the classification questions for a total of 6 pages
+
+```{r}
+```
+
+### Q3
+ne page for EACH of the classification questions for a total of 6 pages
+
+```{r}
+```
+
+# Conclusion
+
+## Column
+
+### Conclusion
+The answers to your research questions and why they matter in a real-world context
+```{r}
+```
+
+# References & Team Contributions
+
+## Column
+
+### References
+and full citations for your data and any packages or sources you relied on
+
+```{r}
+```
+
+### Team Contributions
+Who worked on which portion of the project, 
+```{r}
+```
